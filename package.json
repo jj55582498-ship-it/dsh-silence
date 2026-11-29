@@ -1,0 +1,32 @@
+{
+  "name": "dsh-silence",
+  "version": "1.0.0",
+  "description": "沉默模式：系统通知让 AI 每天问一个问题，用户的输入不会输出到对话窗口。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/silence.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

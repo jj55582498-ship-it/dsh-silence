@@ -1,0 +1,13 @@
+# 沉默模式：宿主钩子按 preset `silence` 认会话。
+- insert:
+    - id: dsh-silence
+      name: dsh-silence
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: silence
+        # 每日检查间隔（毫秒）
+        scanMs: 60000
+        # 首次进入沉默模式后延迟多久发出当天的系统通知（毫秒）
+        initialDelayMs: 3000
+        # 0 = 按本地自然日每天一次；调试时可设正数毫秒作为冷却间隔
+        cooldownMs: 0
