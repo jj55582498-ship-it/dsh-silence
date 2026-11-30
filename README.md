@@ -20,6 +20,7 @@
 ### 怎么装 & 怎么用？
 
 - **安装**：直接在 DSH 插件市场搜索 `dsh-silence` 点击安装；
+- **npm 安装**：`npm install dsh-silence`；
 - 或者把本页面的 GitHub 链接（`https://github.com/jj55582498-ship-it/dsh-silence`）直接发给你的 DSH Agent，跟它说“帮我装一下这个插件”，它自己就会装好。
 - **用法**：新建会话时在模式列表里选 **沉默模式**，看一眼她问了什么，然后自己对着空气慢慢回答，观察她的自言自语吧。
 

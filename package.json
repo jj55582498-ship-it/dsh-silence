@@ -28,5 +28,14 @@
   },
   "engines": {
     "node": ">=22.16.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jj55582498-ship-it/dsh-silence.git"
+  },
+  "homepage": "https://github.com/jj55582498-ship-it/dsh-silence#readme",
+  "bugs": {
+    "url": "https://github.com/jj55582498-ship-it/dsh-silence/issues"
+  },
+  "author": "jj55582498"
 }
